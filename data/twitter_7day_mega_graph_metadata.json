@@ -1,0 +1,18 @@
+{
+  "nodes": 559765,
+  "edges": 412766,
+  "created_at": "2025-09-04T15:00:08.789658",
+  "databases": [
+    "tweets_19.db",
+    "tweets_20.db",
+    "tweets_21.db",
+    "tweets_22.db",
+    "tweets_23.db",
+    "tweets_24.db",
+    "tweets_25.db"
+  ],
+  "limits": {
+    "tweet_limit_per_db": 50000,
+    "user_limit_per_db": 25000
+  }
+}
